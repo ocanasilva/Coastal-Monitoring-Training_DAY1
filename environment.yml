@@ -1,0 +1,27 @@
+# Workshop Day 1, Jupyter notebooks 1-3. 
+
+name: coastal-monitoring
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - dask
+  - scipy
+  - matplotlib
+  - cartopy
+  - requests
+  - cdsapi>=0.7.7
+  - cfgrib
+  - eccodes
+  - statsmodels
+  - geopandas
+  - shapely
